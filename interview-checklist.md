@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle fn handles all redirections including error throwing.
 2.
 3.
-4.
-5.
+4.when something fails,it retries atmost 3 time with exponentially increasing wait time.
+5.our asked message,system instructions and api key goes to the model.
 6.
-7.
-8.
+7.every answers costs tokens depending on the processing needed for the input.
+8.i built requirements,exec plan,code and testing etc.i build it with the help of kiro.
