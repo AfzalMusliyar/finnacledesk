@@ -36,10 +36,18 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle fn handles all redirections including error throwing.
-2.
+
+2.the rule ids should match the existing ids and also the scoring based on cosine similarity rule is listed.
+
 3.
+
 4.when something fails,it retries atmost 3 time with exponentially increasing wait time.
+
 5.our asked message,system instructions and api key goes to the model.
-6.
+
+6.it depends on vector dbs and lists answers of top k matches and highlights and citation of top k rules are shown.
+
 7.every answers costs tokens depending on the processing needed for the input.
-8.i built requirements,exec plan,code and testing etc.i build it with the help of kiro.
+
+8.module 1:i built requirements,exec plan,code and testing etc.i build it with the help of kiro.
+module 2:i built 3 functions split_into_rules(),search() and found_rule_ids().
