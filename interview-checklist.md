@@ -35,15 +35,15 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle fn handles all redirections including error throwing.
+1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle fn handles all redirections including error throwing.i buillt get_my_expense_claims tool on the server which lists the claims data(all columns).
 
 2.the rule ids should match the existing ids and also the scoring based on cosine similarity rule is listed.
 
-3.
+3.the model is not allowed to take any messages and it finds the asker from the sesssion's metadata.
 
 4.when something fails,it retries atmost 3 time with exponentially increasing wait time.
 
-5.our asked message,system instructions and api key goes to the model.
+5.our asked message,system instructions and api key goes to the model.the metadata from context goes to the model,it has the info of the asker as id and not as a message content showing the id.
 
 6.it depends on vector dbs and lists answers of top k matches and highlights and citation of top k rules are shown.
 
@@ -51,3 +51,4 @@ For each question, write two or three sentences in your own words, with one real
 
 8.module 1:i built requirements,exec plan,code and testing etc.i build it with the help of kiro.
 module 2:i built 3 functions split_into_rules(),search() and found_rule_ids().
+module 3a:built get_my_expense_claims() keeping in mind the rules using kiro.
