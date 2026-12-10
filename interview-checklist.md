@@ -39,17 +39,18 @@ For each question, write two or three sentences in your own words, with one real
 
 2.the rule ids should match the existing ids and also the scoring based on cosine similarity rule is listed.
 
-3.the model is not allowed to take any messages and it finds the asker from the sesssion's metadata.agent cant see other employees data and cannot loop more than 4 times.
+3.the model is not allowed to take any messages and it finds the asker from the sesssion's metadata.agent cant see other employees data and cannot loop more than 4 times.agent cannot decide whether a claim is approved, refused, or sent to the manager that decision is made by decide_claim().
 
 4.when something fails,it retries atmost 3 time with exponentially increasing wait time.
 
 5.our asked message,system instructions and api key goes to the model.the metadata from context goes to the model,it has the info of the asker as id and not as a message content showing the id.
 
-6.it depends on vector dbs and lists answers of top k matches and highlights and citation of top k rules are shown.used user message, model reply, tool results, model reply etc .
+6.it depends on vector dbs and lists answers of top k matches and highlights and citation of top k rules are shown.used user message, model reply, tool results, model reply etc .uses a set or dictionary of tuples like (normalized_vendor, date).
 
-7.every answers costs tokens depending on the processing needed for the input.
+7.every answers costs tokens depending on the processing needed for the input.it doesnt cost any tokens as its not an AI call,it is just using pure python code.
 
 8.module 1:i built requirements,exec plan,code and testing etc.i build it with the help of kiro.
 module 2:i built 3 functions split_into_rules(),search() and found_rule_ids().
 module 3a:built get_my_expense_claims() keeping in mind the rules using kiro.
 module 3b:built guard.refusal_for() and agent.answer().
+module 4:built decide_claim() in claim_rules.py which checks 3 rules(meal limit,30 day deadline and duplicate claim) befor approving.
