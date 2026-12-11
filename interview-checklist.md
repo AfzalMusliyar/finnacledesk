@@ -35,7 +35,7 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle fn handles all redirections including error throwing.i buillt get_my_expense_claims tool on the server which lists the claims data(all columns).i build guard and agent where guard runs first only the it goes to agent if not refused.
+1.we have the ui,chat,and gemini api key to get answers from google gemini server.handle() fn handles all redirections including error throwing.i buillt get_my_expense_claims tool on the server which lists the claims data(all columns).i build guard and agent where guard runs first only the it goes to agent if not refused.
 
 2.the rule ids should match the existing ids and also the scoring based on cosine similarity rule is listed.
 
